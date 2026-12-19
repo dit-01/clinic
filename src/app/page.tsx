@@ -116,7 +116,7 @@ export default function HomePage() {
       <section id="home" className="relative overflow-hidden bg-[#edf7fb] pt-[74px]">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_78%_32%,rgba(169,215,235,.72),transparent_28%),radial-gradient(circle_at_8%_88%,rgba(216,239,247,.9),transparent_32%)]" />
         <div className="container relative grid min-h-[650px] items-center gap-8 py-12 md:min-h-[620px] md:py-14 lg:grid-cols-[1fr_1.12fr] lg:max-w-[1180px]">
-          <div className="reveal max-w-[680px]">
+          <div className="reveal hero-copy max-w-[680px]">
             <span className="inline-flex items-center rounded-full border border-[#d0e7f1] bg-white/80 px-4 py-2 text-xs font-bold text-[#578da6]">
               {lang === "ru" ? "ДИАГНОСТИКА УДОБНО РЯДОМ ИЛИ НА ДОМУ" : "ЖАҚЫНДА НЕМЕСЕ ҮЙДЕ ДИАГНОСТИКА"}
             </span>
@@ -124,7 +124,7 @@ export default function HomePage() {
               {t.hero}<br /><span className="text-[#5e9dbc] italic">{t.heroLead}</span>
             </h1>
             <p className="mt-6 max-w-[600px] text-lg leading-8 text-[#607581]">{t.sub}</p>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="hero-actions mt-8 flex flex-wrap gap-3">
               <a href="#contacts" className="btn btn-primary">{t.primary}<ArrowRight size={18} /></a>
               <a href="#services" className="btn btn-white">{t.secondary}</a>
             </div>
