@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #20384a;
+  --blue: #67aaca;
+  --pale: #edf7fb;
+  --white: #ffffff;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #ffffff;
+  color: var(--ink);
+  font-family: "Noto Sans Variable", "Noto Sans", "Segoe UI", Arial, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+button, input, textarea, select { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+
+.container { width: min(1180px, calc(100% - 40px)); margin-inline: auto; }
+.section { padding: 96px 0; }
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #69a7c8;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.eyebrow::before { content: ""; width: 28px; height: 2px; border-radius: 99px; background: #89bdd3; }
+.section-title {
+  margin: 14px 0 18px;
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.02;
+  letter-spacing: -.035em;
+  color: #20384a;
+}
+.section-copy { max-width: 620px; color: #687d88; font-size: 18px; line-height: 1.75; }
+
+.btn {
+  min-height: 52px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 0;
+  border-radius: 12px;
+  padding: 0 22px;
+  cursor: pointer;
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform .22s ease, background .22s ease, box-shadow .22s ease;
+}
+.btn-primary {
+  background: #67aaca;
+  color: white;
+  box-shadow: 0 12px 28px rgba(103,170,202,.22);
+}
+.btn-primary:hover { transform: translateY(-2px); background: #579bbd; box-shadow: 0 16px 34px rgba(103,170,202,.28); }
+.btn-white { background: white; color: #4e6876; border: 1px solid #d6e7ef; }
+.btn-white:hover { transform: translateY(-2px); border-color: #a7cfe1; }
+
+.form-control {
+  height: 52px;
+  width: 100%;
+  border: 1px solid #d3e5ed;
+  border-radius: 12px;
+  background: white;
+  padding: 0 14px;
+  color: #354f5e;
+  outline: none;
+  transition: border .18s ease, box-shadow .18s ease;
+}
+.form-control:focus { border-color: #79b7d2; box-shadow: 0 0 0 4px rgba(121,183,210,.12); }
+
+.service-card { transition: transform .22s ease, border .22s ease, box-shadow .22s ease, background .22s ease; }
+.service-card:hover { transform: translateY(-4px); border-color: #9dcce1; box-shadow: 0 16px 34px rgba(80,145,180,.12); }
+
+.service-card input[type="checkbox"],
+.form-control + label input[type="checkbox"],
+form input[type="checkbox"] {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  border: 2px solid #a9cbd8;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+form input[type="checkbox"]:checked,
+.service-card input[type="checkbox"]:checked {
+  border-color: #67aaca;
+  background-color: #67aaca;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.2l3.1 3.1L13 4.5' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid #deeaef;
+  border-radius: 16px;
+  background: white;
+  padding: 14px 16px;
+  color: #354f5e;
+  text-decoration: none;
+  transition: .22s ease;
+}
+.contact-link > svg { color: #69a8c8; }
+.contact-link small { display: block; margin-bottom: 3px; color: #7a8d96; font-size: 12px; }
+.contact-link:hover { transform: translateY(-2px); border-color: #b1d4e4; box-shadow: 0 12px 28px rgba(80,145,180,.10); }
+
+.reveal { animation: reveal .65s cubic-bezier(.2,.75,.25,1) both; }
+@keyframes reveal { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+
+@media (max-width: 1024px) {
+  .section { padding: 78px 0; }
+  .section-title { font-size: clamp(36px, 7vw, 54px); }
+}
+
+@media (max-width: 700px) {
+  .container { width: min(100% - 28px, 1180px); }
+  .section { padding: 64px 0; }
+  .section-title { font-size: clamp(34px, 10vw, 44px); }
+  .section-copy { font-size: 16px; line-height: 1.65; }
+  .btn { min-height: 48px; width: 100%; }
+  .contact-link { padding: 13px 14px; }
+  #certificates .mx-auto {
+    max-width: 330px;
+  }
+  #certificates article {
+    max-width: 330px;
+    margin-inline: auto;
+  }
+}
+
+@media (hover: none) {
+  .service-card:hover { transform: none; }
+  .contact-link:hover { transform: none; }
+  .btn:hover { transform: none; }
+}
