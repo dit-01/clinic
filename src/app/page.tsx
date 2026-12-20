@@ -197,11 +197,11 @@ export default function HomePage() {
       <section id="specialist" className="section bg-white">
         <div className="container grid items-center gap-12 lg:grid-cols-[.78fr_1.22fr]">
           <div className="mx-auto aspect-square w-full max-w-[410px] overflow-hidden rounded-full border-[10px] border-[#edf7fb] bg-[#dceff7] shadow-[0_20px_50px_rgba(80,145,180,.14)]">
-            <Image src="/images/specialist-new.png" alt="Бейсенбиев Нурлан Амантайевич" width={820} height={820} className="h-full w-full object-cover" />
+            <Image src="/images/specialist-new.png" alt="Бейсенбиев Нурлан Амантаевич" width={820} height={820} className="h-full w-full object-cover" />
           </div>
           <div>
             <div className="eyebrow">{lang === "ru" ? "О СПЕЦИАЛИСТЕ" : "МАМАН ТУРАЛЫ"}</div>
-            <h2 className="section-title">{lang === "ru" ? "Бейсенбиев Нурлан Амантайевич" : "Бейсенбиев Нұрлан Амантайұлы"}</h2>
+            <h2 className="section-title">{lang === "ru" ? "Бейсенбиев Нурлан Амантаевич" : "Бейсенбиев Нұрлан Амантайұлы"}</h2>
             <p className="text-xl font-bold text-[#5e9dbc]">{lang === "ru" ? "Кардиолог высшей категории" : "Жоғары санатты кардиолог"}</p>
             <p className="section-copy mt-5">
               {lang === "ru"
