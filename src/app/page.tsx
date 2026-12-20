@@ -59,7 +59,7 @@ const services: { id: string; category: Exclude<Category, "all">; ru: string; kz
   { id: "scrotum-vessels", category: "doppler", ru: "УЗДГ сосудов мошонки", kz: "Ұма тамырларының УДЗГ" },
   { id: "brain-vessels", category: "doppler", ru: "УЗДГ сосудов головного мозга (ТКДС)", kz: "Ми тамырларының УДЗГ (ТКДС)" },
   { id: "penile-vessels", category: "doppler", ru: "УЗДГ сосудов полового члена", kz: "Жыныс мүшесі тамырларының УДЗГ" },
-  { id: "acupuncture", category: "other", ru: "Иглорефлексотерапия", kz: "Ине рефлексотерапиясы" },
+  { id: "acupuncture", category: "other", ru: "УЗИ", kz: "УДЗ" },
 ];
 
 export default function HomePage() {
@@ -205,14 +205,14 @@ export default function HomePage() {
             <p className="text-xl font-bold text-[#5e9dbc]">{lang === "ru" ? "Кардиолог высшей категории" : "Жоғары санатты кардиолог"}</p>
             <p className="section-copy mt-5">
               {lang === "ru"
-                ? "Опыт работы — 25 лет. Специализация: кардиология, функциональная диагностика и иглорефлексотерапия. Приём возможен очно или онлайн."
-                : "Жұмыс тәжірибесі — 25 жыл. Мамандығы: кардиология, функционалдық диагностика және ине рефлексотерапиясы. Қабылдау офлайн немесе онлайн болуы мүмкін."}
+                ? "Опыт работы — 25 лет. Специализация: кардиология, функциональная диагностика и УЗИ. Приём возможен очно или онлайн."
+                : "Жұмыс тәжірибесі — 25 жыл. Мамандығы: кардиология, функционалдық диагностика және УДЗ. Қабылдау офлайн немесе онлайн болуы мүмкін."}
             </p>
             <div className="mt-7 grid grid-cols-2 gap-3">
               {[
                 [lang === "ru" ? "Опыт" : "Тәжірибе", lang === "ru" ? "25 лет" : "25 жыл"],
                 [lang === "ru" ? "Специализация" : "Мамандығы", lang === "ru" ? "Кардиология" : "Кардиология"],
-                [lang === "ru" ? "Дополнительно" : "Қосымша", lang === "ru" ? "Функциональная диагностика" : "Функционалдық диагностика"],
+                [lang === "ru" ? "Дополнительно" : "Қосымша", lang === "ru" ? "Функциональная диагностика, УЗИ" : "Функционалдық диагностика, УДЗ"],
                 [lang === "ru" ? "Приём" : "Қабылдау", "Онлайн / Офлайн"],
               ].map(([label, value]) => (
                 <div key={label} className="rounded-2xl border border-[#dfeaf0] p-4"><small className="text-xs font-bold uppercase text-[#78aeca]">{label}</small><b className="mt-2 block text-sm text-[#354f5e]">{value}</b></div>
